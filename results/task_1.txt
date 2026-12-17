@@ -1,0 +1,33 @@
+Датасет сохранён: dataset.csv, 5856 строк x 6 столбцов
+
+      date  revenue  users  conversion channel region
+2024-01-01  1961.64    984      0.0305     ads   East
+2024-01-01  1121.83    857      0.0227     ads  North
+2024-01-01  1739.49    698      0.0380     ads  South
+2024-01-01  1288.20    767      0.0291     ads   West
+2024-01-01  2065.44    559      0.0571   email   East
+2024-01-01  1536.51    419      0.0606   email  North
+2024-01-01  1349.76    366      0.0552   email  South
+2024-01-01  1176.07    427      0.0602   email   West 
+
+date          datetime64[ns]
+revenue              float64
+users                  int64
+conversion           float64
+channel               object
+region                object 
+
+                                date    revenue     users  conversion
+count                           5856   5856.000  5856.000    5856.000
+mean   2024-07-01 12:00:00.000000256   1877.244  1001.577       0.036
+min              2024-01-01 00:00:00     87.600   313.000       0.003
+25%              2024-04-01 00:00:00   1207.010   700.000       0.024
+50%              2024-07-01 12:00:00   1758.565   937.000       0.032
+75%              2024-10-01 00:00:00   2403.290  1243.000       0.048
+max              2024-12-31 00:00:00  12277.610  2246.000       0.079
+std                              NaN    920.432   382.222       0.016 
+
+channel: ['ads', 'email', 'organic', 'social']
+region : ['East', 'North', 'South', 'West']
+Период : 2024-01-01 - 2024-12-31
+Пропусков: 0

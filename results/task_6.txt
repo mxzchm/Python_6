@@ -1,0 +1,6 @@
+Кадров анимации (недель): 53
+  task6_1_line_channels.html: 106 КБ
+  task6_2_scatter_region.html: 66 КБ
+  task6_3_animated_weeks.html: 851 КБ
+  task6_4_standalone.html: 4742 КБ
+task6_4_standalone.html содержит plotly.js внутри -> открывается без интернета

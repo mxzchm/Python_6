@@ -1,0 +1,7 @@
+Объектная модель: Figure -> Figure | Axes -> Axes
+Артисты первого Axes (линии): 1 | подписей оси X: Дата
+Сохранено в output/:
+   task2_1_revenue_line.png
+   task2_2_conversion_hist.png
+   task2_3_users_vs_revenue.png
+   task2_4_subplots.png

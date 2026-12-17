@@ -1,0 +1,4 @@
+Шрифт: ['DejaVu Sans']
+Максимум выручки: 44,566.19 (2024-06-07)
+  task3_dual_axis.png: 288 КБ
+  task3_dual_axis.svg: 62 КБ

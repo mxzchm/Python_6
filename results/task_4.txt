@@ -1,0 +1,32 @@
+/home/claude/Python_6/task_4.py:15: UserWarning: The palette list has more values (10) than needed (4), which may not be intended.
+  sns.histplot(data=df, x="conversion", hue="channel", hue_order=CHANNELS, kde=True,
+/home/claude/Python_6/task_4.py:24: UserWarning: The palette list has more values (10) than needed (4), which may not be intended.
+  sns.boxplot(data=df, x="region", y="revenue", hue="channel", order=REGIONS,
+/home/claude/Python_6/task_4.py:34: UserWarning: The palette list has more values (10) than needed (4), which may not be intended.
+  sns.violinplot(data=df, x="region", y="conversion", order=REGIONS, hue="region",
+Медиана конверсии по каналам:
+channel
+ads        0.0277
+email      0.0598
+organic    0.0352
+social     0.0201
+
+Медиана выручки (регион x канал):
+channel     ads   email  organic  social
+region                                  
+East     1973.0  2521.0   3450.0  1153.0
+North    1699.0  2065.0   2817.0  1006.0
+South    1319.0  1645.0   2321.0   745.0
+West     1491.0  1871.0   2574.0   866.0
+
+Медиана конверсии по регионам:
+region
+East     0.0316
+North    0.0320
+South    0.0318
+West     0.0316
+
+Сохранено:
+  task4_1_hist_kde_channel.png
+  task4_2_boxplot_region_channel.png
+  task4_3_violin_region.png
